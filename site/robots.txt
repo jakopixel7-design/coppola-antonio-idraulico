@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.dittacoppolaantonio.it/sitemap.xml
+
+# Indica ai motori di ricerca di indicizzare il sito
+# Modifica l'URL nello sitemap con il dominio reale del sito
